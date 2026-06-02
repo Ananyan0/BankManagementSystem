@@ -1,0 +1,6 @@
+@BankNotificationMicroservice_HostAddress = http://localhost:5217
+
+GET {{BankNotificationMicroservice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

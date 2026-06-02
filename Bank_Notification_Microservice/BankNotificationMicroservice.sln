@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankNotificationMicroservice", "BankNotificationMicroservice\BankNotificationMicroservice.csproj", "{18FC2EEE-5BB2-4640-8B44-5D95E017329D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankNotificationMicroservice.Application", "BankNotificationMicroservice.Application\BankNotificationMicroservice.Application.csproj", "{13EC7B70-8B72-4735-B39C-C17BFE664601}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{0DC92BDE-051B-4673-B0FD-ED104D8FF7B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankNotificationMicroservice.Core", "BankNotificationMicroservice.Core\BankNotificationMicroservice.Core.csproj", "{9126B441-F3EA-463E-87B7-473D384E625E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{643AA8EA-3589-4D99-A17D-99F6C72D5725}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankNotificationMicroservice.Infrastructure", "BankNotificationMicroservice.Infrastructure\BankNotificationMicroservice.Infrastructure.csproj", "{85CBDC6A-1810-4BD1-9AB9-8771E2DDAEF9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{18FC2EEE-5BB2-4640-8B44-5D95E017329D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18FC2EEE-5BB2-4640-8B44-5D95E017329D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18FC2EEE-5BB2-4640-8B44-5D95E017329D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18FC2EEE-5BB2-4640-8B44-5D95E017329D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13EC7B70-8B72-4735-B39C-C17BFE664601}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13EC7B70-8B72-4735-B39C-C17BFE664601}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13EC7B70-8B72-4735-B39C-C17BFE664601}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13EC7B70-8B72-4735-B39C-C17BFE664601}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9126B441-F3EA-463E-87B7-473D384E625E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9126B441-F3EA-463E-87B7-473D384E625E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9126B441-F3EA-463E-87B7-473D384E625E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9126B441-F3EA-463E-87B7-473D384E625E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{85CBDC6A-1810-4BD1-9AB9-8771E2DDAEF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85CBDC6A-1810-4BD1-9AB9-8771E2DDAEF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85CBDC6A-1810-4BD1-9AB9-8771E2DDAEF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85CBDC6A-1810-4BD1-9AB9-8771E2DDAEF9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{13EC7B70-8B72-4735-B39C-C17BFE664601} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9126B441-F3EA-463E-87B7-473D384E625E} = {0DC92BDE-051B-4673-B0FD-ED104D8FF7B6}
+		{85CBDC6A-1810-4BD1-9AB9-8771E2DDAEF9} = {643AA8EA-3589-4D99-A17D-99F6C72D5725}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A4D44F6-C9DD-49F7-ACA0-6ECBDB2674A4}
+	EndGlobalSection
+EndGlobal
